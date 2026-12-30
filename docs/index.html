@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Antonin CHE, étudiant en licence MPCI à Aix-Marseille Université : projets en Python et en web, CentralHome (domotique locale à Marseille), prix « Nature &amp; Informatique » des Trophées NSI 2026.">
+<meta name="description" content="Antonin CHE, étudiant en licence MPCI à Aix-Marseille Université : cofondateur de HAKO (une box pour garder les photos et les fichiers de la famille à la maison), Automatic Dashboard pour Home Assistant, prix « Nature &amp; Informatique » des Trophées NSI 2026.">
 <meta name="author" content="Antonin CHE">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://antoninche.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Antonin CHE, étudiant en licence MPCI">
-<meta property="og:description" content="Antonin CHE, étudiant en licence MPCI à Aix-Marseille Université : projets en Python et en web, CentralHome (domotique locale à Marseille), prix « Nature &amp; Informatique » des Trophées NSI 2026.">
+<meta property="og:description" content="Antonin CHE, étudiant en licence MPCI à Aix-Marseille Université : cofondateur de HAKO (une box pour garder les photos et les fichiers de la famille à la maison), Automatic Dashboard pour Home Assistant, prix « Nature &amp; Informatique » des Trophées NSI 2026.">
 <meta property="og:url" content="https://antoninche.github.io/">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_GB">
@@ -173,6 +173,16 @@
   .more a { font-weight: 600; font-size: .98rem; }
   .more__d { display: block; color: var(--ink-2); font-size: .9rem; line-height: 1.45; }
 
+  .kicker { margin: 0 0 6px; color: var(--accent); font: 600 .8rem/1.3 var(--f-body); letter-spacing: .06em; text-transform: uppercase; }
+  .proj--lead { padding-bottom: 30px; }
+  .proj--lead h3 { font-size: clamp(1.7rem, 4vw, 2.2rem); }
+  .kanji { font-weight: 500; color: var(--ink-2); }
+  .lead-proj { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .lead-proj p + p { margin-top: 10px; }
+  .proj .state { padding-left: 12px; border-left: 2px solid var(--accent); color: var(--ink-2); font-size: .95rem; }
+  .lead-proj__fig { margin: 0; max-width: 420px; }
+  .lead-proj__fig img { display: block; width: 100%; height: auto; border-radius: 8px; background: #FDF7EF; }
+  .lead-proj__fig figcaption { margin-top: 8px; color: var(--ink-2); font-size: .86rem; }
   /* ---------- publication ---------- */
   .ref { margin: 0; padding-left: 1.5em; text-indent: -1.5em; font: 400 1.12rem/1.6 var(--f-display); }
   .ref a { overflow-wrap: anywhere; }
@@ -226,6 +236,10 @@
     .entry__when { padding-top: 3px; }
     .skills { grid-template-columns: 8.5rem minmax(0, 1fr); }
     .skills dt { padding-top: 2px; }
+  }
+  @media (min-width: 900px) {
+    .lead-proj { grid-template-columns: minmax(0, 1fr) 240px; gap: 32px; align-items: start; }
+    .lead-proj__fig { padding-top: 26px; }
   }
   @media (min-width: 640px) {
     .posts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -295,14 +309,15 @@
   <section class="row hero" id="haut">
     <div class="hero__main">
       <h1>Antonin CHE</h1>
-      <p class="lead" data-l="fr">Étudiant en première année de licence MPCI (mathématiques, physique, chimie et informatique) à Aix-Marseille Université. J’aime surtout les maths et la programmation. À côté de mes études, je lance <a href="#centralhome">CentralHome</a>, un service de domotique locale à Marseille.</p>
-      <p class="lead" data-l="en">First-year student in the MPCI bachelor’s programme (mathematics, physics, chemistry and computer science) at Aix-Marseille University, France. Maths and programming are what I enjoy most. Alongside my studies, I’m launching <a href="#centralhome">CentralHome</a>, a local home-automation service in Marseille.</p>
+      <p class="lead" data-l="fr">Étudiant en première année de licence MPCI (mathématiques, physique, chimie et informatique) à Aix-Marseille Université. J’aime surtout les maths et la programmation. À côté de mes études, je suis cofondateur de <a href="#hako">HAKO</a>, une box qui garde les photos et les fichiers de la famille à la maison.</p>
+      <p class="lead" data-l="en">First-year student in the MPCI bachelor’s programme (mathematics, physics, chemistry and computer science) at Aix-Marseille University, France. Maths and programming are what I enjoy most. Alongside my studies, I’m a co-founder of <a href="#hako">HAKO</a>, a box that keeps a family’s photos and files at home.</p>
       <div class="cta">
         <a class="btn btn--main" data-mail href="#contact"><span data-l="fr">Écrire un e-mail</span><span data-l="en">Send an email</span></a>
         <a class="btn" href="https://github.com/antoninche" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a class="btn" href="https://www.linkedin.com/in/antonin-chenavaz-9b9215421/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
       <ul class="facts">
+        <li><span data-l="fr">Cofondateur de HAKO, projet né aux 36h Chrono de Pépite Provence (novembre 2026)</span><span data-l="en">Co-founder of HAKO, a project started at Pépite Provence’s 36h Chrono student entrepreneurship challenge (November 2026)</span></li>
         <li><span data-l="fr">Prix «&nbsp;Nature &amp; Informatique&nbsp;» des Trophées NSI 2026, académie d’Aix-Marseille</span><span data-l="en">“Nature &amp; Informatique” prize, Trophées NSI 2026 (French high-school computer science contest), Aix-Marseille region</span></li>
         <li><span data-l="fr">Co-auteur d’un article publié dans <i>Economics Letters</i> (2026)</span><span data-l="en">Co-author of a paper published in <i>Economics Letters</i> (2026)</span></li>
         <li><span data-l="fr">Bac général 2026, spécialités mathématiques et NSI, mention Très Bien</span><span data-l="en">French baccalauréat 2026, maths and computer science majors, highest honours (mention Très Bien)</span></li>
@@ -323,15 +338,47 @@
     <h2 class="sec__label"><span data-l="fr">Projets</span><span data-l="en">Projects</span></h2>
     <div class="sec__body">
       <ul class="projects">
-        <li class="proj" id="centralhome">
-          <h3>CentralHome</h3>
-          <p data-l="fr">Mon service de domotique locale à Marseille. J’installe chez des particuliers un boîtier Home Assistant qui réunit leurs objets connectés de différentes marques dans une seule application&nbsp;; l’essentiel continue de fonctionner sans internet. L’installation de référence tourne chez moi sur un Raspberry Pi&nbsp;5, avec une vingtaine de services, comme Nextcloud, Immich et Jellyfin, et une sauvegarde chiffrée hors de chez moi chaque nuit.</p>
-          <p data-l="en">My local home-automation service in Marseille. I install a Home Assistant box in people’s homes that brings their connected devices from different brands into a single app; the core features keep working without internet. The reference setup runs at my place on a Raspberry Pi 5, with about twenty services, such as Nextcloud, Immich and Jellyfin, and an encrypted off-site backup every night.</p>
-          <p class="stack">Home Assistant (Matter, Thread, Zigbee), Raspberry Pi&nbsp;5, Docker, HTML, CSS, JavaScript, axe-core</p>
+        <li class="proj proj--lead" id="hako">
+          <div class="lead-proj">
+            <div class="lead-proj__text">
+              <p class="kicker"><span data-l="fr">Mon plus gros projet en cours · cofondateur</span><span data-l="en">My largest current project · co-founder</span></p>
+              <h3>HAKO <span class="kanji" lang="ja">箱</span></h3>
+              <p data-l="fr">Une box qui garde les photos et les fichiers d’une famille à la maison, plutôt que chez Google ou Apple&nbsp;: un Raspberry Pi&nbsp;5 avec un SSD, Immich pour les photos et Nextcloud pour les fichiers. Hako (箱) veut dire «&nbsp;boîte&nbsp;» en japonais. Le projet est né aux 36h Chrono de Pépite Provence, en novembre 2026&nbsp;; nous le menons à trois étudiants d’Aix-Marseille.</p>
+              <p data-l="en">A box that keeps a family’s photos and files at home rather than with Google or Apple: a Raspberry Pi 5 with an SSD, running Immich for photos and Nextcloud for files. Hako (箱) means “box” in Japanese. The project started at Pépite Provence’s 36h Chrono challenge in November 2026; three students from Aix-Marseille run it together.</p>
+              <p data-l="fr">Je m’occupe du logiciel et du système. J’écris HakOS, le système de la box&nbsp;: première installation depuis le navigateur, espace «&nbsp;Gérer ma HAKO&nbsp;», outils pour y déménager ses photos et ses fichiers, aucun port ouvert vers internet et aucun accès de l’équipe sans la demande du client. Je fais aussi le site du projet.</p>
+              <p data-l="en">I handle the software and the system. I write HakOS, the box’s operating system: first-time setup from the browser, a “Manage my HAKO” area, tools to move photos and files onto the box, no port open to the internet and no team access without the customer’s request. I also build the project’s website.</p>
+              <p class="state"><span data-l="fr">Où on en est&nbsp;: HakOS 1.0.0 est publié et testé en machine virtuelle. Rien n’est encore vendu et la société n’est pas créée.</span><span data-l="en">Status: HakOS 1.0.0 is released and tested in virtual machines. Nothing is sold yet and the company has not been registered.</span></p>
+              <p class="stack">Raspberry Pi&nbsp;5, Linux, Docker, Immich, Nextcloud, Python, Shell, TypeScript, Astro, Playwright, GitHub Actions</p>
+              <p class="links">
+                <a href="https://antoninche.github.io/hako/" target="_blank" rel="noopener noreferrer"><span data-l="fr">Site du projet</span><span data-l="en">Project website (in French)</span></a>
+                <a href="https://github.com/antoninche/hako" target="_blank" rel="noopener noreferrer"><span data-l="fr">Code source</span><span data-l="en">Source code</span></a>
+                <a href="https://www.linkedin.com/company/box-hako/" target="_blank" rel="noopener noreferrer"><span data-l="fr">Page LinkedIn</span><span data-l="en">LinkedIn page</span></a>
+              </p>
+            </div>
+            <figure class="lead-proj__fig">
+              <img src="img/hako-box.webp" width="960" height="675" loading="lazy" decoding="async" alt="">
+              <figcaption><span data-l="fr">Le prototype du boîtier, en image de synthèse.</span><span data-l="en">The case prototype, as a 3D render.</span></figcaption>
+            </figure>
+          </div>
+        </li>
+        <li class="proj" id="automatic-dashboard">
+          <h3>Automatic Dashboard</h3>
+          <p data-l="fr">Un tableau de bord complet pour Home Assistant qui se construit tout seul à partir des pièces, des étages et des appareils de la maison&nbsp;: rien à écrire, rien à configurer, et le tableau suit quand on ajoute un appareil. C’est un projet libre et sans but lucratif que j’ai lancé en novembre 2026. Il s’installe depuis le Marketplace de Home Assistant, existe en français et en anglais, et ne contacte aucun service extérieur.</p>
+          <p data-l="en">A complete Home Assistant dashboard that builds itself from the home’s rooms, floors and devices: nothing to write, nothing to configure, and the dashboard follows when a device is added. It is a free, non-profit project I started in November 2026. It installs from the Home Assistant Marketplace, is available in English and French, and never contacts any external service.</p>
+          <p class="stack">TypeScript, Lit, Python, Vitest, Playwright, GitHub Actions<span data-l="fr">, licence Apache&nbsp;2.0</span><span data-l="en">, Apache 2.0 licence</span></p>
           <p class="links">
-            <a href="https://antoninche.github.io/centralhome/" target="_blank" rel="noopener noreferrer"><span data-l="fr">Voir le site</span><span data-l="en">Visit the site (in French)</span></a>
-            <a href="https://github.com/antoninche/centralhome" target="_blank" rel="noopener noreferrer"><span data-l="fr">Code source du site</span><span data-l="en">Website source code</span></a>
-            <a href="https://github.com/antoninche/homelab" target="_blank" rel="noopener noreferrer"><span data-l="fr">Documentation de mon serveur</span><span data-l="en">My server’s documentation</span></a>
+            <a href="https://automatic-dashboard.github.io/" target="_blank" rel="noopener noreferrer"><span data-l="fr">Site et documentation</span><span data-l="en">Website and documentation</span></a>
+            <a href="https://automatic-dashboard.github.io/demo/" target="_blank" rel="noopener noreferrer"><span data-l="fr">Démo en direct</span><span data-l="en">Live demo</span></a>
+            <a href="https://github.com/Automatic-Dashboard/automatic-dashboard" target="_blank" rel="noopener noreferrer"><span data-l="fr">Code source</span><span data-l="en">Source code</span></a>
+          </p>
+        </li>
+        <li class="proj" id="homelab">
+          <h3>Homelab</h3>
+          <p data-l="fr">Mon serveur personnel&nbsp;: un Raspberry Pi&nbsp;5 dans mon studio étudiant, derrière le Wi-Fi partagé de la résidence, sans aucun port ouvert sur internet. Il fait tourner Home Assistant, un DNS filtrant pour l’appartement et 21 conteneurs Docker, avec une supervision (31 sondes, alertes sur le téléphone) et des sauvegardes&nbsp;: copie chiffrée hors site chaque nuit et essai de restauration automatique chaque mois. Tout est documenté, problèmes compris.</p>
+          <p data-l="en">My personal server: a Raspberry Pi 5 in my student flat, behind the residence’s shared Wi-Fi, with no port open to the internet. It runs Home Assistant, a filtering DNS for the flat and 21 Docker containers, with monitoring (31 probes, phone alerts) and backups: an encrypted off-site copy every night and an automatic restore test every month. Everything is documented, problems included.</p>
+          <p class="stack">Linux, Docker, nginx, nftables, Tailscale, AdGuard Home, Uptime Kuma, restic, Home Assistant (Matter, Thread, Zigbee)</p>
+          <p class="links">
+            <a href="https://github.com/antoninche/homelab" target="_blank" rel="noopener noreferrer"><span data-l="fr">Documentation et fichiers</span><span data-l="en">Documentation and files (in French)</span></a>
           </p>
         </li>
         <li class="proj">
@@ -388,6 +435,7 @@
           <li><a href="https://github.com/antoninche/jeu_snake" target="_blank" rel="noopener noreferrer">Snake</a><span class="more__d" data-l="fr">Pygame, règles testables sans fenêtre, animation interpolée</span><span class="more__d" data-l="en">Pygame, rules testable without a window, interpolated animation</span></li>
           <li><a href="https://antoninche.github.io/site-restaurant/" target="_blank" rel="noopener noreferrer"><span data-l="fr">Site de restaurant</span><span data-l="en">Restaurant website</span></a><span class="more__d" data-l="fr">Trois thèmes au choix, horaires d’ouverture calculés en direct</span><span class="more__d" data-l="en">Three switchable themes, live opening hours</span></li>
           <li><a href="https://antoninche.github.io/site-e-commerce/" target="_blank" rel="noopener noreferrer"><span data-l="fr">Boutique de démonstration</span><span data-l="en">Demo online shop</span></a><span class="more__d" data-l="fr">JavaScript sans framework, filtres et panier persistant</span><span class="more__d" data-l="en">Framework-free JavaScript, filters and a persistent cart</span></li>
+          <li><a href="https://antoninche.github.io/tableau_periodique/" target="_blank" rel="noopener noreferrer"><span data-l="fr">Tableau périodique</span><span data-l="en">Periodic table</span></a><span class="more__d" data-l="fr">Site pour réviser le tableau périodique et mon cours de chimie du premier semestre</span><span class="more__d" data-l="en">A site to revise the periodic table and my first-semester chemistry course</span></li>
         </ul>
       </div>
     </div>
@@ -475,7 +523,7 @@
             <div>
               <h3><span data-l="fr">Animateur scientifique, intervenant en informatique (bénévole), CIRM</span><span data-l="en">Volunteer science facilitator in computer science, CIRM</span></h3>
               <p data-l="fr">Une intervention au <a href="https://www.cirm-math.com/" target="_blank" rel="noopener noreferrer">Centre International de Rencontres Mathématiques</a>, à Marseille. Animation d’un stand d’informatique&nbsp;: vulgarisation de notions du programme de NSI (algorithmique, structures de données) par des échanges et des ateliers pratiques.</p>
-              <p data-l="en">One month at the <a href="https://www.cirm-math.com/" target="_blank" rel="noopener noreferrer">Centre International de Rencontres Mathématiques</a> (International Centre for Mathematical Meetings), Marseille. Ran a computer science stand, explaining topics from the French high-school computer science curriculum (algorithms, data structures) through discussions and hands-on workshops.</p>
+              <p data-l="en">A session at the <a href="https://www.cirm-math.com/" target="_blank" rel="noopener noreferrer">Centre International de Rencontres Mathématiques</a> (International Centre for Mathematical Meetings), Marseille. Ran a computer science stand, explaining topics from the French high-school computer science curriculum (algorithms, data structures) through discussions and hands-on workshops.</p>
             </div>
           </li>
           <li class="entry">
